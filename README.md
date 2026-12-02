@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Pramod: building AI systems that show their work" width="100%"/>
+<img src="assets/header.svg" alt="Pramod Yadav: building AI systems that show their work" width="100%"/>
 
 <br/>
 
@@ -12,9 +12,8 @@ I build AI products where **evidence, correctness, and usability** meet.
 
 <br/>
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-<a href="https://x.com/YOUR-HANDLE"><img src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+<a href="https://www.linkedin.com/in/pramod-yadav-72a056357/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:pramodyadav22131@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 
 ---
 

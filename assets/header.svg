@@ -14,10 +14,10 @@
   </defs>
   <rect width="900" height="200" rx="12" fill="url(#bg)"/>
   <rect width="900" height="200" rx="12" fill="url(#grid)" opacity="0.6"/>
-  <rect x="350" y="138" width="200" height="3" rx="1.5" fill="url(#accent)"/>
+  <rect x="330" y="138" width="240" height="3" rx="1.5" fill="url(#accent)"/>
   <text x="450" y="100" text-anchor="middle" fill="#f0f6fc"
         font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif"
-        font-size="46" font-weight="700" letter-spacing="1">Pramod</text>
+        font-size="46" font-weight="700" letter-spacing="1">Pramod Yadav</text>
   <text x="450" y="170" text-anchor="middle" fill="#8b949e"
         font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
         font-size="15">building AI systems that show their work</text>
