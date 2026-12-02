@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#21262d" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff2e88"/>
+      <stop offset="1" stop-color="#2ee6a6"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="200" rx="12" fill="url(#bg)"/>
+  <rect width="900" height="200" rx="12" fill="url(#grid)" opacity="0.6"/>
+  <rect x="350" y="138" width="200" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="450" y="100" text-anchor="middle" fill="#f0f6fc"
+        font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="46" font-weight="700" letter-spacing="1">Pramod</text>
+  <text x="450" y="170" text-anchor="middle" fill="#8b949e"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="15">building AI systems that show their work</text>
+</svg>
